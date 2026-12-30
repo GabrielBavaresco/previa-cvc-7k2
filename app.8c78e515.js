@@ -1,0 +1,2 @@
+const form=document.getElementById("form");form.addEventListener("submit",e=>{e.preventDefault();const t=o=>document.getElementById(o).value.trim(),n=`Ol\xE1! Meu nome \xE9 ${t("nome")}. Telefone: ${t("tel")}.
+${t("msg")}`;window.open("https://wa.me/5516996068242?text="+encodeURIComponent(n),"_blank","noopener")});const float=document.getElementById("float");new IntersectionObserver(([e])=>float.classList.toggle("off",e.isIntersecting)).observe(document.getElementById("cta"));
